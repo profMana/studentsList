@@ -1,3 +1,9 @@
-<div>
-    student pippo from Fossano in present
+<div class="item" [ngStyle]="{backgroundColor: student.present ? '':'red'}"]>
+    student {{student.name}} from {{student.city}} 
+    @if (student.present){
+        <span> is present </span>
+    }
+    @else{
+        <span> is absent </span>
+    }
 </div>
