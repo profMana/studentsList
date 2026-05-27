@@ -1,0 +1,13 @@
+
+<div class="wrapper">
+   <div>
+      @for (s of students; track $index){
+         <div class="item">
+            <span> {{$index + 1 }} => </span>
+            <!-- student {{student.name}} from {{student.city}} is {{student.present}} -->
+             <app-student [student]="s"></app-student>
+         </div>
+      }
+
+   </div>
+</div>

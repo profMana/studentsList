@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-student',
@@ -11,18 +11,30 @@ import { Component } from '@angular/core';
 
 export class Student {
   
-
+  /* names:string[] = ['pippo', 'pluto', 'minnie', 'paperino']
   student:any ={
     name:"pippo",
     city:"Fossano",
-    gender:"m",
+    gender:"M",
     present:false
-  }
+  } */
+
+  @Input() student:any
 
   getStyle(student:any){
-    const backColor:string = student.present ? '#eee' : '#ccc'
+    const backgroundColor:string = student.present ? '#eee' : '#ccc'
     const color:string = student.present ? '' : '#F00'
     const bold:string = student.present ? '' : 'bold'
+    return {backgroundColor, color, "font-weight":bold}
+  }
+
+  ngOnInit(){
+    /* ngOniti viene richiamato ogni volta che il componente 
+      compare a video
+      let n = Math.floor(this.names.length*Math.random())
+      this.student.name=this.names[n]
+    */
+
   }
 
 }

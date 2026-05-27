@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { Student } from "./student/student";
+import { StudentsList } from './students-list/students-list';
 
 @Component({
   selector: 'app-root',
-  imports: [Student],
+  imports: [StudentsList],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
