@@ -20,4 +20,21 @@
 
 app-student{
     width:360px;
+    cursor:pointer;
+}
+
+.wrapper >div{
+    margin:16px;
+}
+
+.add{
+    background-color: #27c;
+    padding:6px 10px;
+    border-radius:6px;
+    color : whitesmoke;
+    cursor:pointer
+}
+
+.add:disabled{
+    background-color: #aaa;
 }

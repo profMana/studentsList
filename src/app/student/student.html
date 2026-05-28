@@ -1,5 +1,5 @@
 <!--div class="item" [ngStyle]="{backgroundColor: student.present ? '':'red'}"-->
-<div class="item" [ngStyle]="getStyle(student)">
+<div class="item" [ngStyle]="getStyle(student)" (click)="gestisciPresenza()">
 
     student 
     <span [ngClass]="{'female':student.gender=='F',

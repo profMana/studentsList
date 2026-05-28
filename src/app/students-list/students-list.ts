@@ -17,4 +17,6 @@ export class StudentsList {
   // Creo una property che si chiama students
   students:any[] = studentsList
 
+  cities=['Fossano', 'Bra', 'Cuneo', 'Alba']
+
 }

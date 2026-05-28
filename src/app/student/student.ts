@@ -28,6 +28,10 @@ export class Student {
     return {backgroundColor, color, "font-weight":bold}
   }
 
+  gestisciPresenza(){
+     this.student.present = !this.student.present 
+  }
+
   ngOnInit(){
     /* ngOniti viene richiamato ogni volta che il componente 
       compare a video
