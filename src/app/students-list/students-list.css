@@ -27,7 +27,7 @@ app-student{
     margin:16px;
 }
 
-.add{
+.add, .delete{
     background-color: #27c;
     padding:6px 10px;
     border-radius:6px;
@@ -37,4 +37,8 @@ app-student{
 
 .add:disabled{
     background-color: #aaa;
+}
+
+.delete{
+    margin-left:10px;
 }
